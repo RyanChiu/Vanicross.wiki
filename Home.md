@@ -6,4 +6,4 @@ And it's only a preview version, we will try hard to make it fancier.
 
 This is a very simple image of the game:
 
-![](http://postimg.org/image/qnwl08qgj/)
+![qucik look](http://postimg.org/image/qnwl08qgj/)
